@@ -14,7 +14,10 @@ I also confirm my credentials here. My UofA PhD since 2021, [MyCreds transcripts
 <img src="https://github.com/MSiam/OnDiscrimination-Canada/blob/c3deb2778c5d197f370d20315e201a2045df7022/imgs/MyCreds.png" width="70%" height="70%"><br><br>
 </div>
 
-*I only focus here on sexism that happened in my story. I am declaring that since 2024 I started to feel *UNSAFE* in Canada, Egypt and the AI field generally speaking, after I held grants with NSERC and other funding agencies.*
+*I only focus here on sexism that happened in my story. I am declaring that since 2024 I started to feel *UNSAFE* in Canada, Egypt and the AI field generally speaking, after I held grants with NSERC and other funding agencies.* To inspect the .eml evidence here, you will need to clone first and open email messages using Apple Mail, Outlook, or others. You can't properly view .eml on GitHub.
+```
+git clone https://github.com/MSiam/OnDiscrimination-Canada.git
+```
 
 <div align="center">
 <img src="https://github.com/MSiam/OnDiscrimination-Canada/blob/c8367acefdd41bd6078ca2f18c6f4b16f53184a0/imgs/SlidesLive.png" width="70%" height="70%"><br><br>
