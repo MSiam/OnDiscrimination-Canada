@@ -41,7 +41,7 @@ The above is part of my NeurIPS 2026 ED Track poster video on Slides Live soon. 
 * :x: Reducing NSERC, if NSERC PIs especially women cant land a position to that extent, then it kills the reputation of the funding agency ofc.
 * :x: More women victims to sexism, sexual harrasment and rape. I do hope all of us are protected, but if the AI community, Canadian institutions and government letting go of ALL of this as normal then ofc that would the next logical consequence. I am relatively well-known in the field, I was in the middle of all of this giving the opening remarks in CVPR 2025 workshop [here](https://sites.google.com/view/pixfoundation/recorded-talks?authuser=0). So what do you think will happen to others who are not as known. People won't be afraid anymore to implement this. Illegal incidents happened against me is publicly available in this repository, if no one cares so why not it goes viral the other way! Let's all do it cause it went unnoticed even for her.
 * :x: Freedom of expression that is meant to whistle blow corruption and discrimination from institutions will be disrespected and eventually removed from our charter rights!
-* :x: We will be back, metaphorically ofc, to the Eupropean Midieval Ages where men are the ones to inherit, or take control of grants :smiley:, and women are meant for ... you know what happened back in time so let's not redo it to ourselves. 
+* :x: We will be back, metaphorically ofc, to the Eupropean Medieval Ages where men are the ones to inherit, or take control of grants :smiley:, and women are meant for ... you know what happened back in time so let's not redo it to ourselves. 
 
 ---
 
@@ -69,7 +69,7 @@ Now some lawyers and adjudicators in the Human Rights Tribunals, like to refer t
   - It involves deliberate deceit by officials.
 * **🚨My case qualifies🚨**
   - It harms the public interest because public funds that were meant for specific research purposes and to hire high quality personnel was not used towards that. The reason was because of public institutions and the funding body itself.
-  - Considering that falsified information about grant termination was conveyed from federal-level institutions employees, e.g., they never relocated the money or closed it according to their procedures - they highlighted ineligible expenses although they are eligible    - they transferred grant and closed grant without the full instalments for no reason.
+  - Considering that falsified information about grant termination was conveyed from federal-level institutions employees, e.g., they never relocated the money or closed it according to their procedures - they highlighted ineligible expenses although they are eligible    - they transferred grant and closed grant without the full installments for no reason.
   - It harms the public interest because they are normalizing racism and sexism, they are normalizing pushing researchers and especially women to sudden zero income and empowering stalkers with this. Leave this to happen and more of it will occur to others! 
 
 ---
