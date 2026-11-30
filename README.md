@@ -8,7 +8,11 @@ I start with the fact that I am a proud Canadian and I love their system, the co
  
 I also love NSERC and I believe its a good funding agency but its currently infested with discrimination, sexism, corruption and is under a lot of political and foreign manipulation to derail AI progress. 
 
-I also confirm my credentials here. My UofA PhD since 2021, [MyCreds transcripts](https://learner.mycreds.ca/sharelink/e715b7a0-a87a-4c5a-a385-c90e9e4633df/b59016d3-29cb-459f-927f-838c8e6456a6), [my thesis](https://ualberta.scholaris.ca/items/a29ed761-60ad-4d54-9b29-ce07d7787cfd) and my PEng with EGBC can be referred to at the [reigstrants directory](https://tools.egbc.ca/Registrant-Directory). They denied me these, hence why I put here.
+I also confirm my credentials here. My UofA PhD since 2021, [MyCreds transcripts](https://learner.mycreds.ca/sharelink/e715b7a0-a87a-4c5a-a385-c90e9e4633df/b59016d3-29cb-459f-927f-838c8e6456a6), [my thesis](https://ualberta.scholaris.ca/items/a29ed761-60ad-4d54-9b29-ce07d7787cfd) and my PEng with EGBC can be referred to at the [reigstrants directory](https://tools.egbc.ca/Registrant-Directory). University of Victoria tried to claim that I dont have these, hence why I put here.
+
+<div align="center">
+<img src="https://github.com/MSiam/OnDiscrimination-Canada/imgs/MyCreds.png" width="70%" height="70%"><br><br>
+</div>
 
 *I only focus here on sexism that happened in my story. I am declaring that since 2024 I started to feel *UNSAFE* in Canada, Egypt and the AI field generally speaking, after I held grants with NSERC and other funding agencies.*
 
