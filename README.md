@@ -82,7 +82,8 @@ Now some lawyers and adjudicators in the Human Rights Tribunals, like to refer t
 * Fired researchers in my lab without my consent and without approving their outstanding salaries and cancelled approved projects for internships, including women and black students.
 * NSERC declared eligible expenses from my grants as ineligible unfairly
 * All my academic and industry applications are rejected, even low-tier fellowships that are at half my last salary
-* Fake early termination of my appointment at UBC that did not address the fact of status change to hold grants at UBC, I still have access to some at UBC except my grants, ability to hire HQP and email* At zero income for almost two years
+* Fake early termination of my appointment at UBC that did not address the fact of status change to hold grants at UBC, I still have access to some at UBC except my grants, ability to hire HQP and email
+* At zero income for almost two years
 * I received sexual harassment and death threats in Egypt, and I was harassed and received threats in Canada
 * Denied from my safety nets in Canada
 * A Canadian university denied me my publicly available PhD and PEng credentials as such rejected my assistant prof. application
