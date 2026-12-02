@@ -1,4 +1,4 @@
-# Whistleblowing Public Canadian Institutions & Federal-level Ones
+# Whistleblowing: Exposing Wrongdoing of Public Canadian Institutions & Federal-level Ones
 
 **In a country where the Law is upheld, where discrimination is fought against all of whats here in this repository should not go unnoticed.**
 
