@@ -105,3 +105,5 @@ Now some lawyers and adjudicators in the Human Rights Tribunals, like to refer t
 * [University of Victoria, Canada](https://github.com/MSiam/OnDiscrimination-Canada/blob/main/UVIC.md)
 * [Amii](https://github.com/MSiam/OnDiscrimination-Canada/blob/main/AMII.md)
 * [NeurIPS & WiML](https://github.com/MSiam/OnDiscrimination-Canada/blob/main/NEURIPS.md)
+
+The **ONLY** message they are currently teaching the new generation in AI from the above, you just have to be thugs, lawless, throw the rule book out of the window and that is how it is done! If persistently they were confronted with the issues including illegal ones and they still have not bothered to fix it. This is the new era of Vigilantism! Might as well teach courses about it at that pace to get everyone ready for that era.
