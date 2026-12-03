@@ -34,10 +34,10 @@ It is due to a strong educational background in Engineering. This
 relates to studying Engineering courses in my BSc, in addition to my Robotics research. So I
 was 100% meeting that requirement. I sent it to the department chair, the Provost office, the equity office, the faculty relations. None helped resolve it, or even provide me an explanation on the above fatal and clear errors. 
 
-:arrow_right: **Update** UVIC is claiming that they never questioned my credentials, i.e., PhD, or PEng [TabJ-Rejection](https://github.com/MSiam/OnDiscrimination-Canada/blob/main/Tab-J/UVIC_Response.pdf). Something along the line that was never used in your evaluation, that still did not address the references error, but more importantly based on the FOI and how they highlighted the missing references and UofA PhD it is though! Also their criteria is stating what are the Necessary Qualifications. In summary, there were errors and it is targetted and instead of fixing these errors after waiting for around 6 months for their response, they replied metaphorically it is how it is and we are never wrong anyway.
+:arrow_right: **Update** UVIC is claiming that they never questioned my credentials, i.e., PhD, or PEng [TabJ-Response](https://github.com/MSiam/OnDiscrimination-Canada/blob/main/Tab-J/UVIC_Repsonse.pdf). Something along the line that was never used in your evaluation, that still did not address the references error, but more importantly based on the FOI and how they highlighted the missing references and UofA PhD it is though! Also their criteria is stating what are the Necessary Qualifications. In summary, there were errors and it is targetted and instead of fixing these errors after waiting for around 6 months for their response, they replied metaphorically it is how it is and we are never wrong anyway.
 
 <div align="center">
-<img src="https://github.com/MSiam/OnDiscrimination-Canada/blob/main/Tab-J/highghlighting_errors.png" width="70%" height="70%"><br><br>
+<img src="https://github.com/MSiam/OnDiscrimination-Canada/blob/57ea1e8d1cfa9f0ca5030c9946a3caacd5b565f8/Tab-J/highglighting_errors.png" width="70%" height="70%"><br><br>
 </div>
 
 
